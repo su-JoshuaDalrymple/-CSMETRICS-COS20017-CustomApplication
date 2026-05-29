@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">CSMETRICS</string>
+    <string name="help_login_sheet_title">SteamID Help</string>
+
+    <string name="help_login_sheet_subtitle_A">What is a SteamID?</string>
+    <string name="help_login_sheet_content_A">Your SteamID is a unique numeric identifier linked to your Steam account. Providing this allows us to safely look up and analyze your Counter-Strike 2 match metrics.</string>
+    <string name="help_login_sheet_subtitle_B">How do I find it?</string>
+    <string name="help_login_sheet_content_B">1. Open Steam on your desktop or browser and navigate to your Profile.\n2. Copy your profile page URL.\n3. Paste the URL into a lookup tool like steamid.io.\n4. Copy the resulting SteamID64 value and paste it above.</string>
+
+    <string name="fail_login_title">Can\'t Find Profile!</string>
+    <string name="fail_login_content">We couldn\'t find a Steam Profile associated with that ID. Please ensure your SteamID64 is correct.</string>
+
+    <string name="fail_leetify_title">We Have Nothing to Show!</string>
+    <string name="fail_leetify_content">Leetify might be busy fixing things, or you\'re just eager to see stats before your first match. Give us a game to work with first!</string>
+
+    <string name="err_network_title">Connection Failed!</string>
+    <string name="err_network_content">Unable to connect to the internet. Please check your network connection and try again.</string>
+
+    <string name="err_generic_title">Oops!</string>
+    <string name="err_generic_content">An Error Occurred, That\'s not supposed to happen, I also don\'t know how that happened!</string>
+
+
+    <string name="bkup_database_title">Offline Backup</string>
+    <string name="bkup_database_content">We weren\'t able to retrieve your recent data, Functionality May be Limited.</string>
+
+    <string name="err_database_title">Database Corrupt!</string>
+    <string name="err_database_content">Unable to successfully retrieve user information from the database!.</string>
+</resources>
